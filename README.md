@@ -9,7 +9,7 @@
 
 **An Arduino-based automatic plant watering system built under ₹1000**
 
-*Automatically detects soil dryness and waters the plant — no human effort needed*
+*Automatically detects Soil Dryness and waters the plant — No human effort needed*
 
 [Live Dashboard](#) · [View Circuit](#circuit-connections) · [Download Code](#arduino-code) · [Bill of Materials](#bill-of-materials)
 
