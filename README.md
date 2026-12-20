@@ -1,4 +1,4 @@
-# 🌱 Smart Irrigation System
+# 🌱 SMART IRRIGATION SYSTEM
 
 <div align="center">
 
