@@ -7,7 +7,7 @@
 ![Status](https://img.shields.io/badge/Status-Working-brightgreen?style=for-the-badge)
 ![License](https://img.shields.io/badge/License-MIT-blue?style=for-the-badge)
 
-**An Arduino-based automatic plant watering system built under ₹1000**
+**An Arduino-based Automatic Plant watering system built under ₹1000**
 
 *Automatically detects Soil Dryness and waters the plant — No human effort needed*
 
